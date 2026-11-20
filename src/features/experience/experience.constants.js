@@ -1,4 +1,5 @@
 export const EXPERIENCE_T_NODE = 'experience'
+export const BACKEND_CRYSTAL = 'backendCrystal'
 export const BACKEND_PAYUNICARD = 'backendPayunicard'
 export const BACKEND_REVENUE = 'backendRevenue'
 export const FULLSTACK_BITOID = 'fullstackBitoid'

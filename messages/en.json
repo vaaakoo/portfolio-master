@@ -1,7 +1,7 @@
 {
   "landingPage": {
     "title": "👋 I'm Vako Janikashvili",
-    "bio": "Middle Backend C# Developer with 3+ years of experience building .NET-based backend systems and REST APIs, and collaborating with frontend developers to deliver integrated solutions. Strong background in clean architecture, distributed systems, relational databases, secure data handling, asynchronous messaging, and production deployment in load-balanced environments.",
+    "bio": "Backend Software Engineer with 4+ years of experience developing backend services and applications using C# and .NET. Experienced in microservices, REST APIs, CQRS, RabbitMQ and SQL databases, with a focus on clean architecture, performance and reliable production systems.",
     "visitBtn": "About Me",
     "or": "or",
     "getCvBtn": "Get the CV"
@@ -13,10 +13,15 @@
     "contact": "Contact"
   },
   "experience": {
+    "backendCrystal": {
+      "title": "Middle Back-End Developer @ Microbank Crystal",
+      "description": "Develop backend services for banking products, lending operations and internal business processes. Work with AltaSoft, Open Banking and Loan Services, Georgian government integrations, REST APIs and service integrations. Contribute to system design, new backend modules and code reviews.",
+      "time": "May 2026 - Present"
+    },
     "backendPayunicard": {
       "title": "Back-End Developer @ Payunicard",
-      "description": "Developed .NET microservices (EF Core, Dapper, MediatR, RabbitMQ) and designed REST APIs utilizing MS SQL stored procedures and Oracle. Deployed and maintained services on IIS and Linux clusters behind HAProxy. Monitored, debugged, and troubleshot production systems using Grafana and Loki; participated in code reviews.",
-      "time": "Aug 2024 - Present"
+      "description": "Developed .NET Core / C# microservices using Entity Framework, MediatR (CQRS), MassTransit and RabbitMQ. Designed REST APIs and worked with MS SQL and Oracle, including complex queries and database optimization. Applied OOP, SOLID, Clean Architecture and Design Patterns; participated in architecture and code reviews. Deployed and supported services on IIS and Linux; monitored production systems using Grafana and Loki.",
+      "time": "Aug 2024 - Jul 2026"
     },
     "backendRevenue": {
       "title": "Back-End Developer @ Revenue Service",
@@ -30,8 +35,8 @@
     },
     "taxController": {
       "title": "Tax Controller @ Revenue Service",
-      "description": "Compliance monitoring, audits, and reporting.",
-      "time": "Mar 2015 - Mar 2023"
+      "description": "Compliance monitoring, audits and reporting.",
+      "time": "Apr 2015 - Aug 2023"
     },
     "mbaIlia": {
       "title": "MBA, Banking and Finance @ Ilia State University",
@@ -89,8 +94,8 @@
   },
   "meta": {
     "home": {
-      "title": "Vako Janikashvili – Middle Backend C# Developer",
-      "description": "Portfolio of Vako Janikashvili, a Middle Backend C# Developer skilled in .NET, REST APIs, and microservices."
+      "title": "Vako Janikashvili – Backend Software Engineer",
+      "description": "Portfolio of Vako Janikashvili, a Backend Software Engineer skilled in C#, .NET, REST APIs, microservices and SQL databases."
     },
     "experience": {
       "title": "Work Experience – .NET Backend | Vako",

@@ -4,6 +4,7 @@ import TimelineIcon from "@/features/experience/components/timelineIcon";
 import TimelineElement from "@/features/experience/components/timelineElement";
 import {useTranslations} from "next-intl";
 import {
+    BACKEND_CRYSTAL,
     BACKEND_PAYUNICARD,
     BACKEND_REVENUE, FULLSTACK_BITOID,
     TAX_CONTROLLER, MBA_ILIA,
@@ -11,6 +12,7 @@ import {
 } from "@/features/experience/experience.constants";
 
 const keys = [
+    {id: BACKEND_CRYSTAL, isWork: true},
     {id: BACKEND_PAYUNICARD, isWork: true},
     {id: BACKEND_REVENUE, isWork: true},
     {id: FULLSTACK_BITOID, isWork: true},
