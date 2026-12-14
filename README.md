@@ -1,4 +1,4 @@
-# Vako Janikashvili – Middle Backend C# Developer Portfolio
+# Vako Janikashvili – Backend Software Engineer Portfolio
 
 Welcome to my professional portfolio, built with a modern stack focusing on performance, clean architecture representation, and a bilingual experience (English & Georgian).
 
